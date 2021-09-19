@@ -39,3 +39,15 @@ Motion commands are dual character commands.
 |  `kd`   | Play dead                     |
 |  `kz`   | Servos to zero position       |
 
+
+## Commands with arguments
+
+Some commands take additional arguments. Arguments are always comma or space separated integers.
+
+| Token | Parameters                               | Termination | Function                                        |
+|:-----:|:-----------------------------------------|:-----------:|:------------------------------------------------| 
+|  `c`  | `idx0, ang0, idx1, ang1, ... idxN, angN` |    `\n`     | Move forward                                    |
+|  `m`  | `idx0, ang0, idx1, ang1, ... idxN, angN` |    `\n`     | Move servos (sequentially when more than one)   |
+|  `M`  | `idx0, ang0, idx1, ang1, ... idxN, angN` |    `\n`     | Move servos (simultaneously when more than one) |
+|  `u`  | `N, inc`                                 |    `\n`     | Meow `N` times, larger value of `inc` results in a faster meow. |
+|  `b`  | `note, duration`                         |    `\n`     | Beep with `note` for `duration` milliseconds |
