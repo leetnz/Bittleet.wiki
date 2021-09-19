@@ -27,14 +27,15 @@ Motion commands are dual character commands.
 |  `kB`   | Move backward                 |
 |  `kb`   | Stop/stand                    |
 |  `kv`   | Step on the spot              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
-|  `k`   |              |
+|  `kc`   | Move slow (crawl)             |
+|  `kw`   | Move medium (walk)            |
+|  `kt`   | Move fast (trot)              |
+|  `ks`   | Sit                           |
+|  `kT`   | Stretch                       |
+|  `kh`   | Greeting (say hi)             |
+|  `kp`   | Do pushups                    |
+|  `ke`   | Fire hydrant mode             |
+|  `kk`   | Check - look around           |
+|  `kd`   | Play dead                     |
+|  `kz`   | Servos to zero position       |
 
